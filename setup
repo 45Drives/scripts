@@ -5,7 +5,7 @@
 # v2
 # OS Supported
 # Rocky 7,8,9
-# Ubuntu 20,22
+# Ubuntu 20,22,24,26
 # Debian Bookworm
 
 # curl -sSL https://repo.45drives.com/setup -o setup-repo.sh &&
@@ -169,8 +169,8 @@ if [ "$distro" == "debian" ]; then
 		exit 1
 	fi
 
-	if [[ "$distro_codename" != "focal" ]] && [[ "$distro_codename" != "jammy" ]] && [[ "$distro_codename" != "bookworm" ]]; then
-	    echo "You are on an unsupported version of Debian/Ubuntu. Current repo support is Ubuntu 22 (jammy), Ubuntu 20(focal), and Debian 12 (Bookworm)"
+	if [[ "$distro_codename" != "focal" ]] && [[ "$distro_codename" != "jammy" ]] && [[ "$distro_codename" != "noble" ]] && [[ "$distro_codename" != "resolute" ]] && [[ "$distro_codename" != "bookworm" ]]; then
+	    echo "You are on an unsupported version of Debian/Ubuntu. Current repo support is Ubuntu 20 (focal), Ubuntu 22 (jammy), Ubuntu 24 (noble), Ubuntu 26 (resolute), and Debian 12 (Bookworm)"
         exit 1
 	fi
 
